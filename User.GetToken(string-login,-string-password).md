@@ -1,5 +1,3 @@
-# User.GetToken(string login, string password)
-
 ```
 using System;
 using YandexMusicApi;
