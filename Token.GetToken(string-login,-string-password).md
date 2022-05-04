@@ -10,7 +10,8 @@ namespace ConsoleApp1
     {
         static void Main(string[] args)
         {
-            Console.WriteLine(User.GetToken("loginOrEmail", "password"));
+            Console.WriteLine(Token.GetToken("loginOrEmail", "password"));
+            Console.WriteLine(Token.token);
         }
     }
 }
@@ -20,4 +21,5 @@ Output:
 
 ```
 {"access_token": "TOKEN", "expires_in": 21414124, "token_type": "bearer", "uid": YouUUIDAccount}
+YOUR TOKEN
 ```
