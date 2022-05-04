@@ -1,3 +1,5 @@
+By the name, you can understand that this method returns your token from YandexMusic
+
 ```
 using System;
 using YandexMusicApi;
