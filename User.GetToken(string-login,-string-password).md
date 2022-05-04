@@ -10,7 +10,7 @@ namespace ConsoleApp1
     {
         static void Main(string[] args)
         {
-            Console.WriteLine(User.GetToken("loginOrEmain", "password"));
+            Console.WriteLine(User.GetToken("loginOrEmail", "password"));
         }
     }
 }
