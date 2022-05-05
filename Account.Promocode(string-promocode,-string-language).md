@@ -1,14 +1,14 @@
 Allows you to activate promotional codes in your account. Token Required
 
 Arguments:
-    * string promocode: Promo code to be activated
-    * string language: The language in which the response from JSON will be. There are following options:
-        * en
-        * ru
-        * uz
-        * uk
-        * kk
-        * hy 
+    1. string promocode: Promo code to be activated
+    2. string language: The language in which the response from JSON will be. There are following options:
+        2.1 en
+        2.2 ru
+        2.3 uz
+        2.4 uk
+        2.5 kk
+        2.6 hy 
 
 Examples:
 
