@@ -30,6 +30,26 @@ namespace ConsoleApp1
 }
 ```
 
+Examples:
+
+```
+using System;
+using YandexMusicApi;
+
+namespace ConsoleApp1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Token.GetToken("YOURLOGIN", "YOURPASSWORD");
+
+            Console.WriteLine(Account.Promocode("12312", "ru"));
+        }
+    }
+}
+```
+
 Output:
 
 ```
