@@ -14,7 +14,25 @@ namespace ConsoleApp1
         static void Main(string[] args)
         {
             Token.GetToken("loginOrEmail", "password");
-            Console.WriteLine(Token.token);
+            Console.WriteLine(Account.Expirements());
+        }
+    }
+}
+```
+
+Example:
+
+```
+using System;
+using YandexMusicApi;
+
+namespace ConsoleApp1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Token.token = "YOURTOKEN";
             Console.WriteLine(Account.Expirements());
         }
     }
