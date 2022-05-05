@@ -19,6 +19,25 @@ namespace ConsoleApp1
 }
 ```
 
+Examples:
+
+```
+using YandexMusicApi;
+using System;
+
+namespace ConsoleApp1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Token.GetToken("YOURLOGIN", "YOURPASSWORD");
+            Console.WriteLine(Account.SettingsGet());
+        }
+    }
+}
+```
+
 Output:
 
 ```
