@@ -13,7 +13,7 @@ namespace ConsoleApp1
         static void Main(string[] args)
         {
             Token.token = "YOURTOKEN";
-            Console.WriteLine(Account.SettingsGet());
+            Console.WriteLine(Account.ShowSettings());
         }
     }
 }
@@ -32,7 +32,7 @@ namespace ConsoleApp1
         static void Main(string[] args)
         {
             Token.GetToken("YOURLOGIN", "YOURPASSWORD");
-            Console.WriteLine(Account.SettingsGet());
+            Console.WriteLine(Account.ShowSettings());
         }
     }
 }
