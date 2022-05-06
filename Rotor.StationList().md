@@ -22,7 +22,7 @@ namespace ConsoleApp1
         static void Main(string[] args)
         {
             Token.token = "YOURTOKEN";
-            Console.WriteLine(Rotor.StationList());
+            Console.WriteLine(Rotor.StationList(language: "ru"));
         }
     }
 }
