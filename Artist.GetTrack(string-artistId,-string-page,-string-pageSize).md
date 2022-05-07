@@ -1,4 +1,4 @@
-Allows you to get artist tracks by their id in YandexMusic. Token Required
+Allows you to get artist tracks by their id in YandexMusic
 
 Example:
 
@@ -12,7 +12,6 @@ namespace ConsoleApp1
     {
         static void Main(string[] args)
         {
-            Token.token = "YOURTOKEN";
             Console.WriteLine(Artist.GetTrack("675068")); //Aritst: Imagine Dragons
         }
     }
