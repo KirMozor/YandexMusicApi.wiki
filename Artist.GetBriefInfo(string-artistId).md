@@ -1,4 +1,4 @@
-Returns the news about the artist according to his ID. Token is required
+Returns the news about the artist according to his ID
 
 Example:
 
@@ -12,7 +12,6 @@ namespace ConsoleApp1
     {
         static void Main(string[] args)
         {
-            Token.token = "YOURTOKEN";
             Console.WriteLine(Artist.GetBriefInfo("675068")); //ArtistId: Imagine Dragons
         }
     }
