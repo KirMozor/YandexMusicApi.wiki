@@ -1,4 +1,4 @@
-Sends the best tracks of the artist in the form of ID. Need a token
+Sends the best tracks of the artist in the form of ID
 
 Example:
 
@@ -13,7 +13,6 @@ namespace ConsoleApp1
     {
         static void Main(string[] args)
         {
-            Token.token = "YOURTOKEN";
             Console.WriteLine(Artist.GetTrackIdByRating("675068")); // ArtistId: Imagine Dragons 
         }
     }
